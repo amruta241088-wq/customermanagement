@@ -1,1 +1,25 @@
 
+
+# Create a Customer
+
+## Overview
+
+Users can create a new customer profile using the Customer Management System.
+
+## Before You Begin
+
+- Sign in to the application.
+- Make sure you have permission to create customers.
+
+## Procedure
+
+1. Open the Customer Management dashboard.
+2. Click **Add Customer**.
+3. Enter the customer's name.
+4. Enter the email address.
+5. Enter the phone number.
+6. Click **Save**.
+
+## Expected Result
+
+The new customer profile is saved and appears in the customer list.
