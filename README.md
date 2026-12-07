@@ -17,3 +17,18 @@ for a fictional Customer Management System.
 - New users
 - Administrators
 - Customer support teams
+## Documentation Structure
+
+| Section | Description |
+|---|---|
+| Getting Started | Introduction and installation |
+| User Guide | Instructions for using the application |
+| Concepts | Explanation of important concepts |
+| Troubleshooting | Solutions to common problems |
+| Release Notes | Product updates |
+
+## Project Status
+
+Documentation version: 1.0
+
+Status: In Progress
