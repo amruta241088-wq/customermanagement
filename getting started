@@ -1,1 +1,27 @@
-getting-started/introduction.md
+
+
+# Introduction
+
+## Overview
+
+Customer Management System (CMS) is a software application that helps organisations manage customer information in one central location.
+
+## Key Features
+
+- Create customer profiles.
+- View customer information.
+- Update customer details.
+- Delete customer records.
+- Manage customer roles.
+
+## Who Should Use This Application?
+
+This application is designed for:
+
+- Customer support teams
+- Sales representatives
+- System administrators
+
+## Related Documentation
+
+- [Create a Customer](../user-guide/create-customer.md)
